@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.30",
+  "released": "2026-11-28T13:06:33+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "主屏排除 QuickStart 自身与更新器、云同步等内部组件，仅保留真实使用的程序"
+  ],
+  "file": "QuickStart-0.2.30-win64.qsp",
+  "size": 5896704,
+  "sha256": "a4e2120b2d2200562664d8f7b4f68b2c40b755740f1a564f6730455bd3493679"
+}
