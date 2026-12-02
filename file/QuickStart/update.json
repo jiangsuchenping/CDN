@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.31",
+  "released": "2026-12-02T03:34:45+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "修复 UWP 应用意外消失，并新增整理建议"
+  ],
+  "file": "QuickStart-0.2.31-win64.qsp",
+  "size": 5942272,
+  "sha256": "3c82ec2867ab9dea75e390d0a9a3630dab6d43f2becf38f89478b60de13738a9"
+}
