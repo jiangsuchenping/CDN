@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.32",
+  "released": "2026-12-10T05:57:13+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "整理建议改为自动折叠，主屏不再出现回收站程序"
+  ],
+  "file": "QuickStart-0.2.32-win64.qsp",
+  "size": 5951488,
+  "sha256": "5b5bc0c8251e0b66c6a3c7c8f2432d5f78f16990bd870638360f3fb66fb4da0d"
+}
