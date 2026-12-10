@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.33",
+  "released": "2026-12-10T08:42:57+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "修复「很少用」区域的软件图标显示"
+  ],
+  "file": "QuickStart-0.2.33-win64.qsp",
+  "size": 5951488,
+  "sha256": "1ecfef657df47d1240cc7bc5e253e76d075e399803123327836dc3a2f080e7d4"
+}
