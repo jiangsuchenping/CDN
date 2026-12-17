@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.34",
+  "released": "2026-12-17T02:31:47+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "隐藏的应用改为主屏折叠展开，设置里的显示已隐藏项开关移除"
+  ],
+  "file": "QuickStart-0.2.34-win64.qsp",
+  "size": 5951488,
+  "sha256": "8b1e68f580f2d38471a0d6446ab8d1311ec696e03a9fe2490b845e69af62974d"
+}
