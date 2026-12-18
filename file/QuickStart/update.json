@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.35",
+  "released": "2026-12-18T03:51:25+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "修复工具全屏时主界面持续抖动"
+  ],
+  "file": "QuickStart-0.2.35-win64.qsp",
+  "size": 5951488,
+  "sha256": "2c74baf33a4d71f591104689868c5693b8993802cba0ed4917e9ed8bfe0f6734"
+}
