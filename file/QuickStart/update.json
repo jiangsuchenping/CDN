@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.36",
+  "released": "2026-12-28T05:08:16+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "隐藏区展开后显示软件历史使用情况"
+  ],
+  "file": "QuickStart-0.2.36-win64.qsp",
+  "size": 5934592,
+  "sha256": "7812af176e31a286d6c7764004079d014fcef1a1d310b6ffad322f2df386fbe2"
+}
