@@ -1,0 +1,14 @@
+{
+  "app": "quickstart",
+  "channel": "stable",
+  "version": "0.2.37",
+  "released": "2026-12-31T03:00:03+00:00",
+  "mandatory": false,
+  "min_supported": "0.1.0",
+  "notes": [
+    "很少用分组取消数量封顶"
+  ],
+  "file": "QuickStart-0.2.37-win64.qsp",
+  "size": 5934592,
+  "sha256": "b7ddda5d28bb76089ef632cb39b686cc8da49fb80b5a3dc12da5b9809aca2b4f"
+}
